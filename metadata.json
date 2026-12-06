@@ -1,0 +1,6 @@
+{
+  "name": "Axiom",
+  "description": "Obsidian-inspired interactive 3D exam study workspace with topic-adaptive WebGL visualizations, structured KaTeX notes, and a context-aware AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
